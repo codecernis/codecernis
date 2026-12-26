@@ -2,7 +2,7 @@
 import random
 from pathlib import Path
 
-LINE = "Hi, I'm Kyle. Sciencing a brighter future through data, one late night at a time."
+LINE = "Hi, I'm Kyle. I make data useful and sleep optional, one late night at a time."
 FONT = "ui-monospace, 'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace"
 W, H, X, Y, SIZE = 1200, 320, 480, 186, 76
 HALF = SIZE * 0.3  # half a monospace letter

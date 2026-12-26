@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Hi, I'm Kyle. Sciencing a brighter future through data, one late night at a time." width="100%">
+  <img src="assets/banner-light.svg" alt="Hi, I'm Kyle. I make data useful and sleep optional, one late night at a time." width="100%">
 </picture>
 
 I turn messy data into something useful, and ideas into apps and websites when I should be asleep. Mostly that means Python, SQL, machine learning, dashboards and automation, plus whatever language the next idea needs. Based in Malaysia.
