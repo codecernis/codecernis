@@ -3,18 +3,26 @@
   <img src="assets/banner-light.svg" alt="Hi, I'm Kyle. I build things after hours and name them after Greek myths." width="100%">
 </picture>
 
-I do data science, and I build Mac apps and websites when I should be asleep. Based in Malaysia. If the banner made you read one word at a time, that's what the first project does to entire novels.
+I turn messy data into something useful, and ideas into apps and websites when I should be asleep. Mostly that means Python, SQL, machine learning, dashboards and automation, plus whatever language the next idea needs. Based in Malaysia.
+
+Off-duty, I'm reading manhwa, auditing coffee shops for research purposes, or getting my ego recalibrated in martial arts and video games.
 
 ### [Project Asteria](https://github.com/codecernis/project-asteria)
 
-A Mac speed-reader for webnovels. It bins the adverts and translator's notes, then force-feeds you the rest one word at a time. Rust and SwiftUI. **[Download it](https://github.com/codecernis/project-asteria/releases/latest)**.
+A speed-reader for webnovels. It bins the adverts and translator's notes, then force-feeds you the rest one word at a time, like the banner just did. Rust and Swift. **[Download it](https://github.com/codecernis/project-asteria/releases/latest)**.
 
-<a href="https://github.com/codecernis/project-asteria"><img src="https://raw.githubusercontent.com/codecernis/project-asteria/main/docs/demo.gif" alt="Asteria: books dropped into the library, then words flashing past one at a time" width="100%"></a>
+<a href="https://github.com/codecernis/project-asteria"><img src="assets/asteria.gif" alt="Asteria: books dropped into the library, then words flashing past one at a time" width="100%"></a>
 
 ### [Project Argus](https://github.com/codecernis/project-argus)
 
-A Bitcoin backtesting engine that retrains its own brain every month. Is it better to just buy and hold? Yes. Python, scikit-learn and Docker.
+Search for almost anything with a price, and Argus tests nine trading strategies on its history without letting them peek at the future. Would you have been better off doing nothing? Usually, yes. Python and Swift.
+
+<a href="https://github.com/codecernis/project-argus"><img src="assets/argus.gif" alt="Argus: nine strategies ranked on NVIDIA's price, then three investments compared side by side" width="100%"></a>
 
 ### [Project Daedalus](https://github.com/codecernis/project-daedalus)
 
 My portfolio, with a solar system you can fly through. Vanilla HTML, CSS and JavaScript, no frameworks, mostly no regrets. **[Visit it](https://codecernis.github.io/project-daedalus/)**.
+
+### Project Virtual Air
+
+My degree thesis: four machine learning models competing to forecast Beijing's air quality. **Being remade soon.**

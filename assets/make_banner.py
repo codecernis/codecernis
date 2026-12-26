@@ -67,7 +67,7 @@ text{{font-family:{FONT}}}
 <path d="M200 96H1000M200 224H1000M{X} 96v14M{X} 224v-14" stroke="{c["line"]}" stroke-width="2" fill="none"/>
 <g class="moving">{"".join(groups)}</g>
 {word_svg("Kyle.", "still")}
-<text x="200" y="262" class="s">data science, native Mac apps, questionable sleep</text>
+<text x="200" y="262" class="s">data, code, coffee, questionable sleep</text>
 </svg>
 '''
 
