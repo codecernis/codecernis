@@ -2,7 +2,7 @@
 import random
 from pathlib import Path
 
-LINE = "Hi, I'm Kyle. I build things after hours and name them after Greek myths."
+LINE = "Hi, I'm Kyle. Sciencing a brighter future through data, one late night at a time."
 FONT = "ui-monospace, 'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace"
 W, H, X, Y, SIZE = 1200, 320, 480, 186, 76
 HALF = SIZE * 0.3  # half a monospace letter
@@ -19,7 +19,7 @@ def pivot(word):
 
 
 def beat(word):
-    return 2.4 if word == "myths." else 1.1 if word[-1] == "." else 0.7 if word[-1] == "," else 0.45
+    return 2.4 if word == "time." else 1.1 if word[-1] == "." else 0.7 if word[-1] == "," else 0.45
 
 
 def word_svg(word, cls):
@@ -67,7 +67,7 @@ text{{font-family:{FONT}}}
 <path d="M200 96H1000M200 224H1000M{X} 96v14M{X} 224v-14" stroke="{c["line"]}" stroke-width="2" fill="none"/>
 <g class="moving">{"".join(groups)}</g>
 {word_svg("Kyle.", "still")}
-<text x="200" y="262" class="s">data, code, coffee, questionable sleep</text>
+<text x="200" y="262" class="s">Business Associate by day, developer after hours</text>
 </svg>
 '''
 
