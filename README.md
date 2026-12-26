@@ -5,11 +5,15 @@
 
 I turn messy data into something useful, and ideas into apps and websites when I should be asleep. Mostly that means Python, SQL, machine learning, dashboards and automation, plus whatever language the next idea needs. Based in Malaysia.
 
+I have too many ideas and too little time. One idea usually turns into three more before the first is finished.
+
 Off-duty, I'm reading manhwa, auditing coffee shops for research purposes, or getting my ego recalibrated in martial arts and video games.
 
 ### [Project Asteria](https://github.com/codecernis/project-asteria)
 
 A speed-reader for webnovels. It bins the adverts and translator's notes, then force-feeds you the rest one word at a time, like the banner just did. Rust and Swift. **[Download it](https://github.com/codecernis/project-asteria/releases/latest)**.
+
+It's on hiatus, like all your favourite novels, until I get some feedback. You can end the wait by **[leaving some](https://github.com/codecernis/project-asteria/issues)**.
 
 <a href="https://github.com/codecernis/project-asteria"><img src="assets/asteria.gif" alt="Asteria: books dropped into the library, then words flashing past one at a time" width="100%"></a>
 
@@ -25,4 +29,9 @@ My portfolio, with a solar system you can fly through. Vanilla HTML, CSS and Jav
 
 ### Project Virtual Air
 
-My degree thesis: four machine learning models competing to forecast Beijing's air quality. **Being remade soon.**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/virtual-air-dark.svg">
+  <img src="assets/virtual-air-light.svg" alt="Virtual Air Forever and Virtual Air Classic: work in progress" width="100%">
+</picture>
+
+My degree thesis had four machine learning models competing to forecast Beijing's air quality. It's being remade soon, as **Forever** and **Classic**.

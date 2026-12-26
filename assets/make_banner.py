@@ -1,4 +1,4 @@
-"""Draws the two profile banners. Run: python3 assets/make_banner.py"""
+"""Draws the profile and Virtual Air banners, dark and light. Run: python3 assets/make_banner.py"""
 import random
 from pathlib import Path
 
@@ -8,8 +8,8 @@ W, H, X, Y, SIZE = 1200, 320, 480, 186, 76
 HALF = SIZE * 0.3  # half a monospace letter
 # Catppuccin Mocha and Latte
 THEMES = {
-    "dark": dict(bg="#1e1e2e", text="#cdd6f4", red="#f38ba8", dim="#a6adc8", line="#45475a", star="#b4befe"),
-    "light": dict(bg="#eff1f5", text="#4c4f69", red="#d20f39", dim="#6c6f85", line="#bcc0cc", star="#7287fd"),
+    "dark": dict(bg="#1e1e2e", text="#cdd6f4", red="#f38ba8", dim="#a6adc8", line="#45475a", star="#b4befe", warn="#f9e2af"),
+    "light": dict(bg="#eff1f5", text="#4c4f69", red="#d20f39", dim="#6c6f85", line="#bcc0cc", star="#7287fd", warn="#df8e1d"),
 }
 
 
@@ -72,5 +72,39 @@ text{{font-family:{FONT}}}
 '''
 
 
+def wip(c):
+    """Virtual Air's two editions, drifting on the wind between hazard tape."""
+    label = "Virtual Air Forever and Virtual Air Classic: work in progress"
+    winds = "".join(
+        f'<path class="wind" style="animation-duration:{d}s;animation-delay:-{d * o:g}s" d="M0 {y}q40 -14 80 0t80 0t80 0" '
+        f'stroke="{c["star"]}" stroke-width="2" stroke-linecap="round" fill="none" opacity=".35"/>'
+        for y, d, o in [(44, 11, .1), (68, 15, .6), (188, 9, .4), (206, 13, .85)])
+    tape = "".join(
+        f'<g clip-path="url(#{i})"><rect y="{y}" width="{W}" height="18" fill="{c["line"]}"/>'
+        f'<path class="tape" d="{"".join(f"M{x} {y + 18}l18 -18h18l-18 18z" for x in range(-72, W + 36, 36))}" fill="{c["warn"]}"/></g>'
+        for i, y in (("top", 0), ("end", 222)))
+    names = "".join(
+        f'<text x="{x}" y="112" text-anchor="middle" class="s">Virtual Air</text>'
+        f'<text x="{x}" y="166" text-anchor="middle" class="n" fill="{colour}">{name}</text>'
+        for x, name, colour in ((300, "Forever", c["star"]), (900, "Classic", c["red"])))
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} 240" role="img" aria-label="{label}">
+<style>
+text{{font-family:{FONT}}}
+.n{{font-size:60px;font-weight:600}} .s{{font-size:20px;fill:{c["dim"]}}}
+.p{{font-size:26px;font-weight:600;fill:{c["bg"]}}}
+.wind{{animation:wind linear infinite}} .tape{{animation:tape 2s linear infinite}}
+@keyframes wind{{from{{transform:translateX(-260px)}}to{{transform:translateX({W + 20}px)}}}}
+@keyframes tape{{to{{transform:translateX(36px)}}}}
+@media (prefers-reduced-motion:reduce){{.wind,.tape{{animation:none}}}}
+</style>
+<defs><clipPath id="all"><rect width="{W}" height="240" rx="18"/></clipPath><clipPath id="top"><rect width="{W}" height="18"/></clipPath><clipPath id="end"><rect y="222" width="{W}" height="18"/></clipPath></defs>
+<g clip-path="url(#all)"><rect width="{W}" height="240" fill="{c["bg"]}"/>{winds}{tape}</g>
+{names}
+<rect x="555" y="98" width="90" height="46" rx="23" fill="{c["warn"]}"/><text x="600" y="130" text-anchor="middle" class="p">WIP</text>
+</svg>
+'''
+
+
 for name, colours in THEMES.items():
     Path(__file__).with_name(f"banner-{name}.svg").write_text(banner(colours))
+    Path(__file__).with_name(f"virtual-air-{name}.svg").write_text(wip(colours))
