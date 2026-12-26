@@ -9,9 +9,15 @@ I have too many ideas and too little time. One idea usually turns into three mor
 
 Off-duty, I'm reading manhwa, auditing coffee shops for research purposes, or getting my ego recalibrated in martial arts and video games.
 
+### [Project Daedalus](https://github.com/codecernis/project-daedalus)
+
+My portfolio, with a solar system you can fly through. Vanilla HTML, CSS and JavaScript, no frameworks, mostly no regrets. **[Visit it](https://codecernis.github.io/project-daedalus/)**.
+
+<a href="https://codecernis.github.io/project-daedalus/"><img src="assets/daedalus.webp" alt="Daedalus: my jobs as planets orbiting the sun, with a spaceship flying between them" width="100%"></a>
+
 ### [Project Asteria](https://github.com/codecernis/project-asteria)
 
-A speed-reader for webnovels. It bins the adverts and translator's notes, then force-feeds you the rest one word at a time, like the banner just did. Rust and Swift. **[Download it](https://github.com/codecernis/project-asteria/releases/latest)**.
+A speed-reader for webnovels. It bins the adverts and translator's notes, then force-feeds you the rest one word at a time, like the banner up top. Rust and Swift. **[Download it](https://github.com/codecernis/project-asteria/releases/latest)**.
 
 It's on hiatus, like all your favourite novels, until I get some feedback. You can end the wait by **[leaving some](https://github.com/codecernis/project-asteria/issues)**.
 
@@ -22,10 +28,6 @@ It's on hiatus, like all your favourite novels, until I get some feedback. You c
 Search for almost anything with a price, and Argus tests nine trading strategies on its history without letting them peek at the future. Would you have been better off doing nothing? Usually, yes. Python and Swift.
 
 <a href="https://github.com/codecernis/project-argus"><img src="assets/argus.gif" alt="Argus: nine strategies ranked on NVIDIA's price, then three investments compared side by side" width="100%"></a>
-
-### [Project Daedalus](https://github.com/codecernis/project-daedalus)
-
-My portfolio, with a solar system you can fly through. Vanilla HTML, CSS and JavaScript, no frameworks, mostly no regrets. **[Visit it](https://codecernis.github.io/project-daedalus/)**.
 
 ### Project Virtual Air
 
