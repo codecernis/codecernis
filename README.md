@@ -11,7 +11,9 @@ Off-duty, I'm reading manhwa, auditing coffee shops for research purposes, or ge
 
 ### [Project Daedalus](https://github.com/codecernis/project-daedalus)
 
-My portfolio, with a solar system you can fly through. Vanilla HTML, CSS and JavaScript, no frameworks, mostly no regrets. **[Visit it](https://codecernis.github.io/project-daedalus/)**.
+My portfolio, with a solar system you can fly through. Vanilla HTML, CSS and JavaScript, no frameworks, mostly no regrets.
+
+Please find my portfolio website **[here](https://codecernis.github.io/project-daedalus/)**, then **[send me an email](https://codecernis.github.io/project-daedalus/#contact)** to prove the tech industry hasn't completely dried up of talent.
 
 <a href="https://codecernis.github.io/project-daedalus/"><img src="assets/daedalus.webp" alt="Daedalus: my jobs as planets orbiting the sun, with a spaceship flying between them" width="100%"></a>
 
